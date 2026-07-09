@@ -12,7 +12,7 @@ Gosto de transformar ideias em soluções funcionais, buscando escrever código 
 Atualmente, meus estudos estão direcionados principalmente para o ecossistema **.NET**, desenvolvimento frontend com **Angular**, bancos de dados, **Docker**, **Kubernetes**, **AWS** e práticas de DevOps.
 
 <p align="left">
-    <a href="https://www.linkedin.com/in/michael-maroco-82a2a840a/" target="_blank">
+    <a href="https://www.linkedin.com/in/michael-maroco/" target="_blank">
         <img 
             alt="LinkedIn" 
             title="Conecte-se comigo no LinkedIn"
